@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/images/banner.png" alt="AutoVoidgloom — Hypixel SkyBlock Voidgloom Seraph T4 Auto Slayer Banner" width="100%"/>
-
 # AutoVoidgloom — Hypixel SkyBlock Voidgloom Seraph T4 Auto Slayer (MC 26.2 Fabric)
 
 **Automated Tier IV Voidgloom Seraph Slayer & Enderman Slayer Macro for Minecraft 26.2 Fabric — featuring Crimson Phase-Skip, AOTV Hitshield Kiting, Yang Glyph Beacon Solver, 4-Spoke Laser Dodge, Nukekubi Gaze Control, Observer HUD & Watchdog Failsafes.**
