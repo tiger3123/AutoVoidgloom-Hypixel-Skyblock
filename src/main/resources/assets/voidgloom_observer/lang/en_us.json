@@ -1,0 +1,7 @@
+{
+  "key.category.voidgloom_observer.controls": "autoVoidgloom Observer",
+  "key.voidgloom_observer.toggle": "Toggle observer",
+  "key.voidgloom_observer.replay": "Start or stop local replay",
+  "key.voidgloom_observer.record": "Start or stop local recording",
+  "key.voidgloom_observer.route": "Preview a route with Baritone"
+}

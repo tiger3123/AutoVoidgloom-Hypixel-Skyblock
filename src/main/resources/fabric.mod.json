@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "autovoidgloom",
+  "version": "1.18.9+26.2",
+  "name": "autoVoidgloom",
+  "description": "Voidgloom IV encounter tracking, replay diagnostics, and Zealot/Slayer controller.",
+  "icon": "assets/autovoidgloom/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "local.voidgloom.fabric.ObserverClient",
+      "local.voidgloom.engine.AutoFarmMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "baritone": "1.19.0",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-key-mapping-api-v1": "*",
+    "fabric-message-api-v1": "*",
+    "fabric-rendering-v1": "*"
+  }
+}
